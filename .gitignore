@@ -1,0 +1,62 @@
+# General
+.DS_Store
+Thumbs.db
+*.log
+*.tmp
+*.bak
+*.swp
+
+# Environment
+.env
+.env.*
+!.env.example
+
+# Node
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+.pnp/
+.pnp.cjs
+
+# Build outputs
+dist/
+build/
+.out/
+.next/
+.nuxt/
+.cache/
+.vite/
+coverage/
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.pytest_cache/
+.venv/
+venv/
+.envrc
+
+# IDEs/Editors
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# OS
+Desktop.ini
+$RECYCLE.BIN/
+
+# Others
+coverage/
+*.coverage
+.husky/_/
+.prettier*
+.eslintcache
+storybook-static/

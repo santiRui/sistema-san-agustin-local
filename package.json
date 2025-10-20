@@ -1,0 +1,23 @@
+{
+  "name": "sistema-local",
+  "version": "1.0.0",
+  "description": "App Electron para leer balanza Novel Kretz ECO 2 y enviar lecturas a Supabase",
+  "main": "src/main.js",
+  "author": "",
+  "license": "MIT",
+  "type": "module",
+  "scripts": {
+    "start": "electron .",
+    "dev": "electron .",
+    "build": "echo 'Agregar empaquetado más adelante si se necesita'"
+  },
+  "devDependencies": {
+    "electron": "^38.1.0"
+  },
+  "dependencies": {
+    "@serialport/parser-readline": "^13.0.0",
+    "@supabase/supabase-js": "^2.57.4",
+    "dotenv": "^17.2.2",
+    "serialport": "^13.0.0"
+  }
+}
